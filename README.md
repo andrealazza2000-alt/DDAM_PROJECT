@@ -27,7 +27,7 @@ pip install -r requirements.txt
 
 Open the notebooks with Jupyter or VS Code, using the Python interpreter of the `.venv`.
 
-Spark runs locally (`local[4]`, 4 GB driver memory, 16 shuffle partitions). Temporary Spark files are written to `spark_tmp/`.
+Spark runs locally; the Spark settings (cores, driver memory) are in the first code cell of each notebook.
 
 ## Data
 
@@ -40,18 +40,19 @@ Notebook 01 checks the data and saves a typed copy in Parquet format, which the 
 
 ## What to run, in order
 
-Run 01 first: it prepares the data that all the other notebooks read. Then run 02–05 in any order, and 06 last, because M2 uses the thread profiles of M1.
+Run 01 first: it prepares the data that the other notebooks read. Then run 02–06.
 
 | notebook | what it does | reads |
 |---|---|---|
-| `01_DataUnderstanding_Cleaning` | data understanding, quality checks, type casting, Parquet export, reply table | raw CSV |
+| `01_DataUnderstanding_Cleaning` | data understanding, quality checks, type casting, Parquet export | raw CSV |
 | `02 - A1 Support Requests` | A1: unanswered support requests by category and subreddit | output of 01 |
 | `03_A2` | A2: activity of new users in the 90 days after their first request | output of 01 |
 | `04_A3` | A3: posting intentions and comments per post by category | output of 01 |
 | `05 - M1 Conversation Clustering` | M1: clustering of first-day support threads | output of 01 |
-| `06_M2` | M2: category prediction, two algorithms on two data versions, baselines | output of 01 and 05 |
+| `06_M2` | M2: category prediction, two algorithms on two data versions, baselines | output of 01 (see note below) |
 
 The figures used in the report are saved in `code/figures/`.
+
 `06_M2` also reads two intermediate tables from `data/clean/` (the reply table and the M1 thread profiles), produced during our local runs.
 
 ## Repository structure
