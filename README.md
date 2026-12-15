@@ -26,7 +26,7 @@ We analyse the metadata version of the *Reddit Mental Health Dataset* (2018–20
 │   ├── 02 - A1 Support Requests.ipynb
 │   ├── 03_A2.ipynb
 │   ├── 04_A3.ipynb
-│   ├── 05_M1.ipynb
+│   ├── 05 - M1 Conversation Clustering.ipynb
 │   ├── 06_M2.ipynb
 │   └── figures/          # figures produced by the notebooks
 ├── report/               # project report and presentation slides
