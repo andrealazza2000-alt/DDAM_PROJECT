@@ -23,7 +23,7 @@ We analyse the metadata version of the *Reddit Mental Health Dataset* (2018–20
 .
 ├── code/                 # one notebook per question, run in order
 │   ├── 01_DataUnderstanding_Cleaning.ipynb
-│   ├── 02_A1.ipynb
+│   ├── 02 - A1 Support Requests.ipynb
 │   ├── 03_A2.ipynb
 │   ├── 04_A3.ipynb
 │   ├── 05_M1.ipynb
