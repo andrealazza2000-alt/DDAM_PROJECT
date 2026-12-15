@@ -36,7 +36,7 @@ The data are **not** in this repository (about 5 GB).
 1. Download the metadata version of the *Reddit Mental Health Dataset* (CSV) provided for the course.
 2. Put the CSV file in a folder `data/` in the repository root.
 
-Notebook 01 converts the CSV to Parquet (`data/reddit_mh_parquet/`) and writes the prepared tables to `data/clean/`. The `data/` folder is ignored by Git and is recreated by running the notebooks.
+Notebook 01 checks the data and saves a typed copy in Parquet format, which the other notebooks read instead of the CSV. The paths are set in the first code cell of each notebook; adjust them if your folder layout is different. The `data/` folder is ignored by Git.
 
 ## What to run, in order
 
@@ -52,6 +52,7 @@ Run 01 first: it prepares the data that all the other notebooks read. Then run 0
 | `06_M2` | M2: category prediction, two algorithms on two data versions, baselines | output of 01 and 05 |
 
 The figures used in the report are saved in `code/figures/`.
+`06_M2` also reads two intermediate tables from `data/clean/` (the reply table and the M1 thread profiles), produced during our local runs.
 
 ## Repository structure
 
