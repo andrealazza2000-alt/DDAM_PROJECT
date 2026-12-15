@@ -1,0 +1,11 @@
+# Dataset and Spark outputs (too large, not versioned)
+data/
+spark_tmp/
+*.parquet
+*.csv
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
